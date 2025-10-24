@@ -8,7 +8,7 @@ public class KalkulatorInteraktif {
 
         System.out.println("=== Kalkulator Sederhana (Tambah & Kurang) ===");
 
-        // Meminta input angka pertama
+
         System.out.print("Masukkan angka pertama: ");
         angka1 = input.nextDouble();
 
